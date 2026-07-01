@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberShan - Portfolio</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{
+background:#050505;
+color:#fff;
+scroll-behavior:smooth;
+overflow-x:hidden;
+}
+
+/* Navbar */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+position:fixed;
+width:100%;
+top:0;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+nav h1{color:#00E5FF;}
+nav ul{display:flex;gap:20px;list-style:none;}
+nav ul li a{color:white;text-decoration:none;transition:0.3s;}
+nav ul li a:hover{color:#00E5FF;}
+
+/* Hero */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:radial-gradient(circle,#111,#000);
+position:relative;
+}
+.hero img{
+width:140px;
+margin-bottom:20px;
+filter:drop-shadow(0 0 20px #00E5FF);
+}
+.hero h1{
+font-size:3rem;
+color:#00E5FF;
+}
+.hero p{
+margin-top:10px;
+font-size:1.2rem;
+}
+.buttons{
+margin-top:20px;
+}
+.btn{
+padding:12px 25px;
+margin:10px;
+border:none;
+cursor:pointer;
+border-radius:25px;
+transition:0.3s;
+}
+.btn-primary{
+background:#00E5FF;
+color:black;
+}
+.btn-outline{
+border:2px solid #00E5FF;
+background:transparent;
+color:#00E5FF;
+}
+.btn:hover{transform:scale(1.05);}
+
+/* Sections */
+section{
+padding:80px 60px;
+}
+
+/* About */
+.about img{
+width:120px;
+border-radius:50%;
+margin-bottom:20px;
+}
+
+/* Skills */
+.skill{
+margin:10px 0;
+}
+.bar{
+background:#222;
+height:10px;
+border-radius:10px;
+overflow:hidden;
+}
+.fill{
+height:100%;
+background:#00E5FF;
+}
+
+/* Services */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+.card{
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:15px;
+text-align:center;
+transition:0.3s;
+border:1px solid rgba(0,229,255,0.2);
+}
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #00E5FF;
+}
+
+/* Portfolio */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+.item{
+background:#111;
+height:150px;
+border-radius:10px;
+display:flex;
+align-items:center;
+justify-content:center;
+border:1px solid #222;
+}
+
+/* Contact */
+form{
+display:flex;
+flex-direction:column;
+gap:10px;
+max-width:400px;
+}
+input,textarea{
+padding:10px;
+border:none;
+border-radius:5px;
+outline:none;
+}
+
+/* Footer */
+footer{
+text-align:center;
+padding:20px;
+border-top:1px solid #222;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+<h1>CyberShan</h1>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+<img src="logo.png" alt="logo">
+<h1>CyberShan</h1>
+<p><span id="typed"></span></p>
+<div class="buttons">
+<button class="btn btn-primary">Hire Me</button>
+<button class="btn btn-outline">View Portfolio</button>
+</div>
+</section>
+
+<!-- About -->
+<section id="about">
+<h2>About Me</h2>
+<p>I am a creative Graphic Designer specializing in branding, logos, and social media design.</p>
+
+<div class="skill">Photoshop<div class="bar"><div class="fill" style="width:90%"></div></div></div>
+<div class="skill">Illustrator<div class="bar"><div class="fill" style="width:85%"></div></div></div>
+<div class="skill">Canva<div class="bar"><div class="fill" style="width:95%"></div></div></div>
+<div class="skill">Figma<div class="bar"><div class="fill" style="width:80%"></div></div></div>
+</section>
+
+<!-- Services -->
+<section id="services">
+<h2>Services</h2>
+<div class="services">
+<div class="card">Logo Design</div>
+<div class="card">Business Card</div>
+<div class="card">Social Media Posts</div>
+<div class="card">Banner Design</div>
+<div class="card">Packaging</div>
+<div class="card">Brand Identity</div>
+</div>
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio">
+<h2>Portfolio</h2>
+<div class="gallery">
+<div class="item">Logo</div>
+<div class="item">Poster</div>
+<div class="item">Banner</div>
+<div class="item">Thumbnail</div>
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+<h2>Contact</h2>
+<p>📞 9326292514</p>
+<p>📧 shancyber7@gmail.com</p>
+
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<input type="text" placeholder="Phone">
+<textarea rows="4" placeholder="Message"></textarea>
+<button class="btn btn-primary">Send</button>
+</form>
+</section>
+
+<footer>
+© 2026 CyberShan | All Rights Reserved
+</footer>
+
+<!-- Typed JS -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<script>
+var typed = new Typed("#typed", {
+strings: [
+"Graphic Designer",
+"Logo Designer",
+"Brand Expert",
+"Social Media Designer"
+],
+typeSpeed:60,
+backSpeed:30,
+loop:true
+});
+</script>
+
+</body>
+</html>
